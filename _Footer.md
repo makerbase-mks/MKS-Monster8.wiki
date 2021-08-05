@@ -1,5 +1,6 @@
 - Hardware description
   - [description](description)
+  - [sch/pin/size](SCH_PIN_SIZE)
 - Firmware
   - [Marlin 2.0.x](Marlin_2.0.X)
   - [Klipper](Klipper)
