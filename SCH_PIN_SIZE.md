@@ -1,0 +1,1 @@
+- You can refer to hardware path file: https://github.com/makerbase-mks/MKS-Monster8/tree/main/hardware
