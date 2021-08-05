@@ -1,3 +1,4 @@
+# Contents
 - Hardware description
   - [description](description)
   - [sch/pin/size](SCH_PIN_SIZE)
