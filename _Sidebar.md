@@ -3,6 +3,9 @@
 - Firmware
   - [Marlin 2.0.x](Marlin_2.0.X)
   - [Klipper](Klipper)
+- Upload and update firmware
+  - [DFU Upload](DFU_upload)
+  - [TF card or Udisk update](TF_UDISK_update)
 - Drivers
   - [STEP/DIR mode](STEP_DIR_mode)
   - [TMC UART mode](TMC_UART_mode)
@@ -14,12 +17,17 @@
   - MKS TS35
     - [TFT CLASSIC UI](TFT_CLASSIC_UI)
     - [TFT COLOR UI](TFT_COLOR_UI)
+  - MKS H43
+    - [MKS H43](MKS_H43)
   - LCD12864/LCD2004
     - [LCD12864/2004](LCD12864_2004)
-- EEPROM
-  - [EEPROM](EEPROM)
+- MKS power control
+  - [MKS PWC](MKS_PWC)
+  - [MKS UPS](MKS_UPS)
+- TF card
+  - [TF card](TF_card)
 - Udisk
   - [Udisk](Udisk)
+- EEPROM
+  - [EEPROM](EEPROM)
 - FAQ
-
-  
