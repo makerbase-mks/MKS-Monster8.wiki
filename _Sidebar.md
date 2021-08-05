@@ -1,3 +1,4 @@
+- [Monste8 Wiki](Home)
 - Hardware description
   - [description](description)
 - Firmware
