@@ -1,1 +1,1 @@
-Welcome to the MKS-Monster8 wiki!
+# Welcome to the MKS-Monster8 wiki!
