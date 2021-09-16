@@ -1,6 +1,6 @@
 # Config
 - In platformio.ini file
-  - Set: default_envs = mks_robin_nano_v3_usb_flash_drive // or = mks_robin_nano_v3_usb_flash_drive_msc
+  - Set: default_envs = mks_monster8_usb_flash_drive // or = mks_monster8_usb_flash_drive_msc
 
 - In Configuration.f file
   - Enable: #define SDSUPPORT
