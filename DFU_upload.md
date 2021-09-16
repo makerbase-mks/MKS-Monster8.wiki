@@ -8,7 +8,7 @@
 
 ![MKS Monster8 DFU](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Image/MKS_Monster8_DFU.png)
 - Copy your compiled the mks_monster8.bin file to DFU-Upload path
-- Run DFU-Upload.bat
+- Run DFU-Upload-firmware.bat
 
 ![MKS_Monster8_DFU_path](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Image/MKS_Monster8_DFU_path.png)
 ![MKS_Monster8_DFU_upload](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Image/MKS_Monster8_DFU_upload.png)
