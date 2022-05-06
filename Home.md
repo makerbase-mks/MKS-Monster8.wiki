@@ -1,6 +1,6 @@
 # Welcome to the MKS-Monster8 wiki!
 
-# Contents
+# Contents-Monster8 V1
 - Hardware description
   - [description](description)
   - [sch/pin/size](SCH_PIN_SIZE)
@@ -35,3 +35,6 @@
 - EEPROM
   - [EEPROM](EEPROM)
 - FAQ
+
+# Contents-Monster8 V2
+- [MKS MONSTER8 V2.0 manual](MKS_MONSTER8_V2_manual_based_on_Klipper_firmware_to_configure_Voron_2_4_machine)
