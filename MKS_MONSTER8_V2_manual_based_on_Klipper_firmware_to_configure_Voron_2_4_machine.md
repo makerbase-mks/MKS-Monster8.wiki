@@ -4,6 +4,8 @@ MKS MONSTER8 V2.0 motherboard is an upgraded motherboard , compared to MKS MOSTE
 ## Wiring diagram of each port on the motherboard
 https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/1.png
 ## Motor wiring based on Voron 2.4
+https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/2.png
+https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/3.png
 ##  Wiring of the leveling sensor PL08N on the board
 The three wires of PL08N are brown to the positive pole of the power supply, blue to the negative pole of the power supply, and black to the leveling interface signal pin; when PL08N is only used for leveling, the signal line (black) of PL08N is connected to the Z_MAX limit S terminal; when PL08N Used as zero return Z limit (when z_safe_homing function, the signal line (black) of PL08N is connected to Z_MIN limit.
 ## Enstop wiring based on Voron 2.4
