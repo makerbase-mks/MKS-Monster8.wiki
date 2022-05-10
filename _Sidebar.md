@@ -1,3 +1,4 @@
+MKS MONSTER8 V1.0
 - Hardware description
   - [description](description)
   - [sch/pin/size](SCH_PIN_SIZE)
@@ -32,3 +33,5 @@
 - EEPROM
   - [EEPROM](EEPROM)
 - FAQ
+MKS Monster8 V2 Manual
+- [MKS MONSTER8 V2.0 manual](MKS MONSTER8 V2.0 manual)
