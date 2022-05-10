@@ -5,7 +5,10 @@ MKS MONSTER8 V2.0 motherboard is an upgraded motherboard , compared to MKS MOSTE
 https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/1.png
 ## Motor wiring based on Voron 2.4
 https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/2.png
+
 https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/3.png
+
+https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/4.png
 ##  Wiring of the leveling sensor PL08N on the board
 The three wires of PL08N are brown to the positive pole of the power supply, blue to the negative pole of the power supply, and black to the leveling interface signal pin; when PL08N is only used for leveling, the signal line (black) of PL08N is connected to the Z_MAX limit S terminal; when PL08N Used as zero return Z limit (when z_safe_homing function, the signal line (black) of PL08N is connected to Z_MIN limit.
 ## Enstop wiring based on Voron 2.4
@@ -13,6 +16,7 @@ Based on Voron 2.4, the home position of X axis and Y axis is the upper right co
 
 ## Raspberry Pi and motherboard connection diagram
 
+https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/5.png
 # Driver jumper setting
 Note: The voltage supplied to the driver on the motherboard can be set by jumpers. It can be set to 3.3 or 5V. It must be set to one of them. If the driver is not set, it will not work. It is recommended to set it to 5V. (The sensorless function of the old marlin firmware is required. Set to 3.3V) When set to 3.3V, the voltage driven by the A4988 will be halved and the current will also be halved.
 
