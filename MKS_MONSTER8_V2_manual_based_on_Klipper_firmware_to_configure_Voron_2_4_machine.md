@@ -103,3 +103,61 @@ The function of SSH is to send commands to operate the Raspberry Pi, compile fir
 
 
 5)Click on the newly created session connection, the password input interface will pop up, password: raspberry, enter the user interface shell of the Linux operating system after entering the password.
+#Firmware update
+Copy the firmware mks_monster8.bin file to the TF card, insert the TF card into the TF card slot of the motherboard, and then power on the motherboard, wait for one minute, after the firmware upgrade, the mks_monster8.bin file in the TF card will be renamed to MKS_MONSTER8.CUR Firmware download link:
+https://github.com/makerbase-mks/MKS-Monster8/tree/main/klipper%20firmware
+#Modify printer.cfg file
+Download link of printer.cfg of MKS MONSTER8 V2.0：
+https://github.com/makerbase-mks/MKS-Monster8/tree/main/klipper%20firmware/Voron%202.4%20config
+
+## Create a new file on fluidd
+Find the "+" in the "Configuration" tab, click to add a file, the file name is: printer.cfg
+
+
+
+
+## Edit the printer.cfg file
+1)Click the newly added file "printer.cfg" and select "Edit"
+
+2)Open the downloaded printer.cfg and copy the contents to the newly created configuration file printer.cfg
+## Modification of motherboard id
+1)Enter ls /dev/serial/by-id/* in the shell, then press Enter, the iD of the motherboard will be displayed in the shell
+
+
+2)Copy the motherboard ID to printer.cfg
+
+
+3)Save and restart. After restarting, klipper will automatically connect to the printer without the previous error. At this time, you can control and operate the printer.
+
+
+# 4Z automatic leveling (sensor is PL08N)
+## Set sensor signal pin
+The sensor signal pin needs to be set according to the wiring of the motherboard (the black line is the signal line of PL08N, which is connected to the Z_MAX limit PB12 based on Voron 2.4).
+Note: Use the z_safe_home function, skip this configuration, see 8.4 z_safe_home configuration (the default configuration is to enable the PL08N z_safe_home function)
+
+## Offset setting
+Based on Voron2.4, the X and Y axis offsets are 0 and 25, and the Z offset (z_offset) can be tested and adjusted after leveling.
+
+## Set the probe position
+The setting of the probe position can be set according to the size of your own machine. The default configuration is a machine with a size of 250X250mm.
+
+     
+## z_safe_home settings
+Note: z_safe_home uses PL08N as the zero return limit of the Z axis. Other configuration items are the same as those without z_safe_home (except 7.2 setting the sensor signal pin). If the z_safe_home function is not used, the following configuration is not necessary.
+1), sensor signal pin setting, use z_safe_home function, use z_min limit pin, z_min pin is PB13, z_enstop pin needs to be set to be consistent with the detection pin
+
+
+
+
+
+2). Add the z_safe_home code in the configuration file, and set the position when z_safe_home is reset (z_safe_home is generally in the middle of the platform)
+
+
+#automatic leveling operation on fluidd
+ Send the command G32 in the console to start automatic leveling
+
+# z_offset adjustment
+1) Operate the X and Y axis to zero on fluidd, and move the extrusion head to the middle of the platform
+2) Then the console sends the command PROBE_CALIBRATE
+3) Then send the command TESTZ Z=-1 or TESTZ Z=-0.1 to the console, and slowly lower the Z axis until the extrusion nozzle and the platform keep the distance of A4 paper thickness
+4) Finally, send the command ACCEPT, the console will return the value of z_offset, and then copy the value to z_offset in the configuration file.
