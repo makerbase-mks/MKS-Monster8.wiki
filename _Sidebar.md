@@ -34,3 +34,5 @@ MKS MONSTER8 V1.0
   - [EEPROM](EEPROM)
 - FAQ
 
+MKS Monster8 V2.0
+-[MKS Monster8 V2.0 Manual](MKS_MONSTER8_V2_manual_based_on_Klipper_firmware_to_configure_Voron_2_4_machine)
