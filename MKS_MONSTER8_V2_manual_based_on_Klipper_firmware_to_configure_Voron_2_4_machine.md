@@ -2,7 +2,7 @@
 MKS MONSTER8 V2.0 motherboard is an upgraded motherboard , compared to MKS MOSTER8 V1.0, this motherboard has been upgraded to support neopixel,support MAX31865 temperature measurement module, reserved wifi module interface (will support RRF firmware);Added 5V/3A power output, which can supply power to Raspberry Pi, added power supply anti-reverse short circuit protection circuit,a protection circuit is added to the PL08N interface, and an anti-back EMF protection circuit is added to the drive circuit.
 #Wiring diagram
 ## Wiring diagram of each port on the motherboard
-https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/1.png
+(https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/1.png)
 ## Motor wiring based on Voron 2.4
 https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/2.png
 
