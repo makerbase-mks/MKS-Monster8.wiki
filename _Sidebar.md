@@ -33,5 +33,4 @@ MKS MONSTER8 V1.0
 - EEPROM
   - [EEPROM](EEPROM)
 - FAQ
-MKS Monster8 V2 Manual
-- [MKS MONSTER8 V2.0 manual](MKS MONSTER8 V2.0 manual)
+
