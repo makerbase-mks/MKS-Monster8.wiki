@@ -8,10 +8,10 @@ MKS MONSTER8 V2.0 motherboard is an upgraded motherboard , compared to MKS MOSTE
 ## Motor wiring based on Voron 2.4
 - As shown
 
-![MKS_Monster8_2]https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/2.png
+![MKS_Monster8_2](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/2.png)
 - As shown
 
-![MKS_Monster8_3]https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/3.png
+![MKS_Monster8_3](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/3.png)
 
 https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/4.png
 ##  Wiring of the leveling sensor PL08N on the board
