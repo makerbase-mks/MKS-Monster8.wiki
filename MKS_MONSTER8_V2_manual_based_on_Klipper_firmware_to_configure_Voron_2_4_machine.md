@@ -116,9 +116,12 @@ Download link of printer.cfg of MKS MONSTER8 V2.0：
 https://github.com/makerbase-mks/MKS-Monster8/tree/main/klipper%20firmware/Voron%202.4%20config
 ## Create a new file on fluidd
 Find the "+" in the "Configuration" tab, click to add a file, the file name is: printer.cfg
+
 ![MKS_Monster8_24](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/24.png)
+
 ## Edit the printer.cfg file
 1)Click the newly added file "printer.cfg" and select "Edit"
+
 ![MKS_Monster8_25](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/25.png)
 
 2)Open the downloaded printer.cfg and copy the contents to the newly created configuration file printer.cfg
