@@ -42,9 +42,7 @@ TMC2225 drives the subdivision jumper mode, and the second jumper cap (M1) on th
 
 ## TMC2208, TMC2209, TMC2225, TMC2226 UART mode jumper settings
 TMC2208, TMC2209, TMC2225, TMC2226 UART mode jumper settings are the same, the third jumper on the left under the driver is plugged into uart mode, as shown in the figure below (X-axis as an example):
-
-
-Note: Based on Voron V2.4, in order to facilitate the drive current adjustment, the default configuration of the mks monter8 V1.0 motherboard (the configuration obtained on the mks qq group or mks github) is to enable 7 TMC2209 UART modes, so use it directly The default configuration requires 7 drivers to be set to uart mode.
+![MKS_Monster8_10](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/10.png)
 
 # Install Fluidd system image on Raspberry Pi
 ## Hardware preparation
@@ -63,9 +61,6 @@ https://notepad-plus.en.softonic.com/
 
 
 ## Flash image
-## Format TF card
-Format the TF card before flash the image
-## Flash image
 1)Insert the formatted TF card into the card reader, and insert the card reader into the computer
 2)Unzip the downloaded fluiddpi image file
 3)Install the downloaded balenaEtcher-Setup-1.5.122.exe
@@ -73,31 +68,29 @@ Format the TF card before flash the image
 4) Run balenaEtcher
 
 5) Import the decompressed image file
-
+![MKS_Monster8_11](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/11.png)
 
 
 6)selet TF card
 
-
-
+![MKS_Monster8_12](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/12.png)
 7) Click to start flash
 
-
+![MKS_Monster8_13](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/13.png)
 
 ## Raspberry Pi network connection
 1) Safely eject the TF card and reinsert the card reader. The system will recognize a 256M partition, open the partition and find the "fluiddpi-wpa-supplicant.txt" file.
 
 2)Enter the wireless network name and password, and uncomment the # sign. After setting, save and exit, remove the card, install it on the Raspberry Pi and power on.
-
-
+![MKS_Monster8_14](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/14.png)
+![MKS_Monstter8_15](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/15.png)
 
 3) Check the iP of the new device on the router management interface and record
-
+ ![MKS_Monster8_16](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/16.png)
 4) Enter the recorded ip address in the browser and enter the fluidd interface
-
 Note: After logging in for the first time, an error will occur when the correct configuration file is not fully configured, and you don't need to deal with it. After the correct configuration file is configured later, the error will not appear.
-
-
+![MKS_Monster8_17](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/17.png)
+![MKS_Monster8_18](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/18.png)
 # SSH connection
 The function of SSH is to send commands to operate the Raspberry Pi, compile firmware, upgrade the system, and so on.
 1) Download and install Xshell software, Xshell6Portable download address:https://www.netsarang.com/zh/free-for-home-school/
