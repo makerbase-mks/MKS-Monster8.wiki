@@ -38,6 +38,7 @@ TMC2208, TMC2209, TMC2226 drive the subdivision jumper mode, the 2 jumper caps (
 
 ## TMC2225 common mode jumper setting
 TMC2225 drives the subdivision jumper mode, and the second jumper cap (M1) on the right under the drive is inserted into 16 subdivisions, as shown in the following figure (X-axis as an example):
+![MKS_Monster8_9](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/9.png)
 
 ## TMC2208, TMC2209, TMC2225, TMC2226 UART mode jumper settings
 TMC2208, TMC2209, TMC2225, TMC2226 UART mode jumper settings are the same, the third jumper on the left under the driver is plugged into uart mode, as shown in the figure below (X-axis as an example):
