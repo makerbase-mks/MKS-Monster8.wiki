@@ -30,11 +30,11 @@ Note: The voltage supplied to the driver on the motherboard can be set by jumper
 ## A4988 driver jumper setting
 A4988 drives the subdivision jumper mode, the 3 jumper caps below the driver are plugged into 16 subdivisions, as shown in the figure below (X-axis as an example):
 
-
+![MKS_Mnoster8_7](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/7.png)
 ## TMC2208, TMC2209, TMC2226 common jumper setting mode
 TMC2208, TMC2209, TMC2226 drive the subdivision jumper mode, the 2 jumper caps (M0, M1) below the drive are plugged into 16 subdivisions, as shown in the following figure (X-axis as an example):
 
-
+![MKS_Monster_8](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/8.png)
 
 ## TMC2225 common mode jumper setting
 TMC2225 drives the subdivision jumper mode, and the second jumper cap (M1) on the right under the drive is inserted into 16 subdivisions, as shown in the following figure (X-axis as an example):
