@@ -95,19 +95,22 @@ Note: After logging in for the first time, an error will occur when the correct 
 The function of SSH is to send commands to operate the Raspberry Pi, compile firmware, upgrade the system, and so on.
 1) Download and install Xshell software, Xshell6Portable download address:https://www.netsarang.com/zh/free-for-home-school/
 2) Open the Xshell software and establish a new session
+![MKS_Monster8_19](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/19.png)
 
-
+![MKS_Monster8_20](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/20.png)
 
 
 
 
 
 3)Then click connect
+![MKS_Monster8_21](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/21.png)
 
 4) After connecting, the user name setting interface will pop up, enter the usr name: pi
 
-
+![MKS_Monster8_22](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/22.png)
 5)Click on the newly created session connection, the password input interface will pop up, password: raspberry, enter the user interface shell of the Linux operating system after entering the password.
+![MKS_Monster8_23](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/23.png)
 #Firmware update
 Copy the firmware mks_monster8.bin file to the TF card, insert the TF card into the TF card slot of the motherboard, and then power on the motherboard, wait for one minute, after the firmware upgrade, the mks_monster8.bin file in the TF card will be renamed to MKS_MONSTER8.CUR Firmware download link:
 https://github.com/makerbase-mks/MKS-Monster8/tree/main/klipper%20firmware
@@ -118,11 +121,12 @@ https://github.com/makerbase-mks/MKS-Monster8/tree/main/klipper%20firmware/Voron
 ## Create a new file on fluidd
 Find the "+" in the "Configuration" tab, click to add a file, the file name is: printer.cfg
 
-
+![MKS_Monster8_24](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/24.png)
 
 
 ## Edit the printer.cfg file
 1)Click the newly added file "printer.cfg" and select "Edit"
+![MKS_Monster8_25](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/25.png)
 
 2)Open the downloaded printer.cfg and copy the contents to the newly created configuration file printer.cfg
 ## Modification of motherboard id
