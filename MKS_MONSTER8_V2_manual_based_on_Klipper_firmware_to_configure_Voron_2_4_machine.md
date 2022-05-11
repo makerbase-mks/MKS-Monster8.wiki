@@ -21,7 +21,7 @@ Based on Voron 2.4, the home position of X axis and Y axis is the upper right co
 
 ## Raspberry Pi and motherboard connection diagram
 
-https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/5.png
+![MKS_Monster8_3]（https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/5.png）
 # Driver jumper setting
 Note: The voltage supplied to the driver on the motherboard can be set by jumpers. It can be set to 3.3 or 5V. It must be set to one of them. If the driver is not set, it will not work. It is recommended to set it to 5V. (The sensorless function of the old marlin firmware is required. Set to 3.3V) When set to 3.3V, the voltage driven by the A4988 will be halved and the current will also be halved.
 
