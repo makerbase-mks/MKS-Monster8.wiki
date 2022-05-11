@@ -101,7 +101,9 @@ The function of SSH is to send commands to operate the Raspberry Pi, compile fir
 ![MKS_Monster8_21](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/21.png)
 4) After connecting, the user name setting interface will pop up, enter the usr name: pi
 ![MKS_Monster8_22](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/22.png)
+
 5)Click on the newly created session connection, the password input interface will pop up, password: raspberry, enter the user interface shell of the Linux operating system after entering the password.
+
 ![MKS_Monster8_23](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/23.png)
 #Firmware update
 Copy the firmware mks_monster8.bin file to the TF card, insert the TF card into the TF card slot of the motherboard, and then power on the motherboard, wait for one minute, after the firmware upgrade, the mks_monster8.bin file in the TF card will be renamed to MKS_MONSTER8.CUR Firmware download link:
