@@ -128,36 +128,37 @@ Find the "+" in the "Configuration" tab, click to add a file, the file name is: 
 ## Modification of motherboard id
 1)Enter ls /dev/serial/by-id/* in the shell, then press Enter, the iD of the motherboard will be displayed in the shell
 
-
+![MKS_Monster8_27](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/27.png)
 2)Copy the motherboard ID to printer.cfg
-
+![MKS_Monster8](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/28.png)
 
 3)Save and restart. After restarting, klipper will automatically connect to the printer without the previous error. At this time, you can control and operate the printer.
-
+![MKS_Monster8](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/29.png)
 
 # 4Z automatic leveling (sensor is PL08N)
 ## Set sensor signal pin
 The sensor signal pin needs to be set according to the wiring of the motherboard (the black line is the signal line of PL08N, which is connected to the Z_MAX limit PB12 based on Voron 2.4).
 Note: Use the z_safe_home function, skip this configuration, see 8.4 z_safe_home configuration (the default configuration is to enable the PL08N z_safe_home function)
+![MKS_Monster8_48](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/48.png)
 
 ## Offset setting
 Based on Voron2.4, the X and Y axis offsets are 0 and 25, and the Z offset (z_offset) can be tested and adjusted after leveling.
-
+![MKS_Monster8_49](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/49.png)
 ## Set the probe position
 The setting of the probe position can be set according to the size of your own machine. The default configuration is a machine with a size of 250X250mm.
-
+![MKS_Monster8_50](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/50.png)
      
 ## z_safe_home settings
 Note: z_safe_home uses PL08N as the zero return limit of the Z axis. Other configuration items are the same as those without z_safe_home (except 7.2 setting the sensor signal pin). If the z_safe_home function is not used, the following configuration is not necessary.
 1), sensor signal pin setting, use z_safe_home function, use z_min limit pin, z_min pin is PB13, z_enstop pin needs to be set to be consistent with the detection pin
 
-
+![MKS_Monster8_51](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/51.png)
 
 
 
 2). Add the z_safe_home code in the configuration file, and set the position when z_safe_home is reset (z_safe_home is generally in the middle of the platform)
 
-
+![MKS_Monster8_52](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/52.png)
 #automatic leveling operation on fluidd
  Send the command G32 in the console to start automatic leveling
 
