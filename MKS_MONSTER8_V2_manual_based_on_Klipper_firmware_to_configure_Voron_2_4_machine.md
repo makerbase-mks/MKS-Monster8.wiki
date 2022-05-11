@@ -106,7 +106,7 @@ The function of SSH is to send commands to operate the Raspberry Pi, compile fir
 
 ![MKS_Monster8_23](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/23.png)
 
-#Firmware update
+# Firmware update
 Copy the firmware mks_monster8.bin file to the TF card, insert the TF card into the TF card slot of the motherboard, and then power on the motherboard, wait for one minute, after the firmware upgrade, the mks_monster8.bin file in the TF card will be renamed to MKS_MONSTER8.CUR Firmware download link:
 https://github.com/makerbase-mks/MKS-Monster8/tree/main/klipper%20firmware
 #Modify printer.cfg file
