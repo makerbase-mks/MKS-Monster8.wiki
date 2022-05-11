@@ -100,7 +100,9 @@ The function of SSH is to send commands to operate the Raspberry Pi, compile fir
 3)Then click connect
 ![MKS_Monster8_21](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/21.png)
 4) After connecting, the user name setting interface will pop up, enter the usr name: pi
+
 ![MKS_Monster8_22](https://github.com/makerbase-mks/MKS-Monster8/blob/main/hardware/Monster8%20V2/22.png)
+
 
 5)Click on the newly created session connection, the password input interface will pop up, password: raspberry, enter the user interface shell of the Linux operating system after entering the password.
 
